@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YE YINT OO | Architectural &amp; Heritage Sagyin Marble</title>
+  <meta name="description" content="YE YINT OO — Direct quarry-to-studio Sagyin marble Buddha statues, bespoke marble furniture, architectural sheet plates, and custom sculptures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+Myanmar:wght@400;600;700&family=Noto+Sans+Thai:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="YE YINT OO Home">
+        <span class="brand-logo-wrap">
+          <img
+            src="images/logo.jpg"
+            alt="YE YINT OO Logo"
+            class="brand-logo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+          />
+          <span class="brand-mark-fallback" aria-hidden="true">YYO</span>
+        </span>
+        <span class="brand-text">
+          <strong>YE YINT OO</strong>
+          <small data-i18n="brandSubtitle">SAGYIN MARBLE ATELIER</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#heritage" data-i18n="navHeritage">Sagyin Heritage</a>
+        <a href="#catalog" data-i18n="navCatalog">Collections</a>
+        <a href="#process" data-i18n="navProcess">9-Stage Craft</a>
+        <a href="#contact" data-i18n="navContact">Direct Inquiry</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Trilingual Switcher: English / Myanmar / Thai -->
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="my">မြန်မာ</button>
+          <button type="button" class="lang-btn" data-lang="th">ไทย</button>
+        </div>
+
+        <button id="openCartBtn" class="cart-trigger" type="button" aria-label="Open Quotation List">
+          <span data-i18n="cartLabel">Quotation List</span>
+          <span id="cartCountBadge" class="badge">0</span>
+        </button>
+
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          &#9776;
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#heritage" data-i18n="navHeritage">Sagyin Heritage</a>
+      <a href="#catalog" data-i18n="navCatalog">Collections</a>
+      <a href="#process" data-i18n="navProcess">9-Stage Craft</a>
+      <a href="#contact" data-i18n="navContact">Direct Inquiry</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">SAGYIN HILLS QUARRY TO GLOBAL ARCHITECTURE</p>
+          <h1 data-i18n="heroTitle">Enduring Stone, Carved with Sacred Precision.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            YE YINT OO transforms crystalline Sagyin white and amber marble blocks into sacred Buddha statues, bespoke architectural furniture, graded sheet plates, and custom sculptures—exported worldwide in ISPM-15 certified crates.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-i18n="heroBtnExplore">Explore Marble Catalog</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="heroBtnQuote">Request Custom Quote</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>Grade A–C</strong>
+              <span data-i18n="metric1">Strict Quarry &amp; Slab Sorting</span>
+            </div>
+            <div>
+              <strong>9-Stage</strong>
+              <span data-i18n="metric2">End-to-End Fabrication Control</span>
+            </div>
+            <div>
+              <strong>ISPM-15</strong>
+              <span data-i18n="metric3">Export-Safe Wooden Crating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="stone-card">
+            <div class="stone-card-badge" data-i18n="heroCardBadge">Sagyin Hills Crystalline Marble • Mandalay</div>
+            <div class="hero-showcase-img-wrap">
+              <img
+                src="images/buddha-lustrous-white.jpg"
+                alt="YE YINT OO Sagyin White Marble Buddha Statue"
+                class="hero-showcase-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+              />
+              <div class="hero-img-fallback" style="display:none;">
+                <span>YE YINT OO • SAGYIN MARBLE</span>
+              </div>
+            </div>
+            <div class="stone-card-footer">
+              <span data-i18n="heroCardFooter">Custom Dimensions &amp; Export Crating</span>
+              <a href="#catalog" data-i18n="heroCardLink">Build Inquiry &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sagyin Village Heritage Section -->
+    <section id="heritage" class="section heritage-section">
+      <div class="container heritage-grid">
+        <div class="heritage-intro">
+          <p class="eyebrow" data-i18n="heritageEyebrow">ORIGIN &amp; PROVENANCE</p>
+          <h2 data-i18n="heritageTitle">The Living Stone Tradition of Sagyin Village</h2>
+          <p data-i18n="heritageP1">
+            Located north of Mandalay in Madaya Township, the Sagyin Hills have served for centuries as Myanmar’s premier source of fine-grained, translucent white and warm honey-amber marble—historically prized for royal pagodas, sacred Buddha images, and monumental architecture.
+          </p>
+          <p data-i18n="heritageP2">
+            At YE YINT OO, we unite generational Myanmar stone-carving mastery with multi-blade gang-saw slicing, mirror-grade diamond polishing, and disciplined international export logistics.
+          </p>
+        </div>
+
+        <div class="heritage-pillars">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3 data-i18n="pillar1Title">Direct Quarry Block Selection</h3>
+            <p data-i18n="pillar1Desc">Raw blocks are inspected at the Sagyin quarry face for crystal density, structural soundness, and natural veining before heavy-haul transport to our primary workshop.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3 data-i18n="pillar2Title">Master Sculptors &amp; Millimeter Calibration</h3>
+            <p data-i18n="pillar2Desc">Sacred iconography and lotus pedestals are hand-carved by master artisans, while architectural slabs and dining tables are calibrated to exact millimeter tolerances.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3 data-i18n="pillar3Title">Chat-First Trade Concierge</h3>
+            <p data-i18n="pillar3Desc">Receive live studio photos, slab grade videos, and custom dimensions directly on WhatsApp, Viber, LINE, Facebook Messenger, WeChat, or Email.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog & Live Quotation Builder -->
+    <section id="catalog" class="section catalog-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="catalogEyebrow">CURATED COLLECTIONS</p>
+            <h2 data-i18n="catalogTitle">Architectural &amp; Sculptural Marble Catalog</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Product Categories">
+            <button class="filter-btn active" data-category="all" type="button" data-i18n="filterAll">All Works</button>
+            <button class="filter-btn" data-category="statues" type="button" data-i18n="filterStatues">Buddha Statues</button>
+            <button class="filter-btn" data-category="furniture" type="button" data-i18n="filterFurniture">Marble Furniture</button>
+            <button class="filter-btn" data-category="slabs" type="button" data-i18n="filterSlabs">Sheet Plates &amp; Slabs</button>
+            <button class="filter-btn" data-category="custom" type="button" data-i18n="filterCustom">Custom Sculptures &amp; Vases</button>
+          </div>
+        </div>
+
+        <div id="productGrid" class="product-grid">
+          <!-- Populated dynamically by products.js & app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9-Stage Operations Workflow -->
+    <section id="process" class="section process-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="processEyebrow">QUALITY ASSURANCE</p>
+            <h2 data-i18n="processTitle">9-Stage Quarry-to-Client Production Standard</h2>
+          </div>
+          <p class="section-sub" data-i18n="processSub">Every commission is tracked by batch tag from raw block extraction to crane-assisted job-site delivery.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="step-card"><span>01</span><h4 data-i18n="step1Title">Procurement &amp; Sourcing</h4><p data-i18n="step1Desc">Selecting high-grade raw Sagyin marble blocks from vetted quarry suppliers.</p></div>
+          <div class="step-card"><span>02</span><h4 data-i18n="step2Title">Heavy-Haul Logistics</h4><p data-i18n="step2Desc">Multi-axle transport of raw stone blocks directly to our primary factory.</p></div>
+          <div class="step-card"><span>03</span><h4 data-i18n="step3Title">Primary Block Processing</h4><p data-i18n="step3Desc">Slicing blocks into flat sheet plates or rough-cutting blocks for statues.</p></div>
+          <div class="step-card"><span>04</span><h4 data-i18n="step4Title">Precision Shaping</h4><p data-i18n="step4Desc">Cutting slabs and blocks into exact architectural dimensions and profiles.</p></div>
+          <div class="step-card"><span>05</span><h4 data-i18n="step5Title">Grading &amp; Inspection</h4><p data-i18n="step5Desc">Classifying stone into Grades A, B, and C by veining, color, and strength.</p></div>
+          <div class="step-card"><span>06</span><h4 data-i18n="step6Title">Surface Polishing</h4><p data-i18n="step6Desc">Multi-stage diamond grinding and mirror-polishing for lasting luster.</p></div>
+          <div class="step-card"><span>07</span><h4 data-i18n="step7Title">Value-Added Fabrication</h4><p data-i18n="step7Desc">Hand-sculpting statues, assembling furniture, and custom engraving.</p></div>
+          <div class="step-card"><span>08</span><h4 data-i18n="step8Title">ISPM-15 Crating</h4><p data-i18n="step8Desc">High-density foam padding inside fumigated wooden export crates.</p></div>
+          <div class="step-card"><span>09</span><h4 data-i18n="step9Title">Delivery &amp; Protection</h4><p data-i18n="step9Desc">Crane-truck unloading and transparent replacement guarantee on transit claims.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Quotation & Multi-Channel Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow" data-i18n="contactEyebrow">DIRECT FACTORY DESK</p>
+          <h2 data-i18n="contactTitle">Start Your Marble Commission</h2>
+          <p data-i18n="contactLead">
+            Add items from our catalog to auto-fill your quotation request below, or message our export and domestic sales team directly via your preferred messaging app.
+          </p>
+
+          <div class="channel-cards">
+            <a id="channelWhatsApp" class="channel-card" href="#" target="_blank" rel="noopener">
+              <strong>WhatsApp Business</strong>
+              <span data-i18n="chWaDesc">Instant slab photos &amp; international quotes</span>
+            </a>
+            <a id="channelViber" class="channel-card" href="#" target="_blank" rel="noopener">
+              <strong>Viber Direct</strong>
+              <span data-i18n="chViberDesc">Domestic Myanmar &amp; regional desk</span>
+            </a>
+            <a id="channelLine" class="channel-card" href="#" target="_blank" rel="noopener">
+              <strong>LINE Official</strong>
+              <span data-i18n="chLineDesc">Thailand &amp; ASEAN project inquiries</span>
+            </a>
+            <a id="channelMessenger" class="channel-card" href="#" target="_blank" rel="noopener">
+              <strong>Facebook Messenger</strong>
+              <span data-i18n="chMsgDesc">Catalog updates &amp; quick chat</span>
+            </a>
+            <a id="channelWeChat" class="channel-card" href="#wechatModal">
+              <strong>WeChat ID</strong>
+              <span data-i18n="chWcDesc">Copy WeChat ID for China &amp; East Asia trade</span>
+            </a>
+            <a id="channelEmail" class="channel-card" href="#">
+              <strong>Official Email</strong>
+              <span data-i18n="chEmailDesc">CAD drawings, BOQs &amp; formal proforma invoices</span>
+            </a>
+          </div>
+        </div>
+
+        <form id="quotationForm" class="quote-form">
+          <div class="form-header">
+            <h3 data-i18n="formTitle">Auto-Filled Quotation Request</h3>
+            <button type="button" id="syncCartToFormBtn" class="btn-link" data-i18n="formRefresh">Refresh from List</button>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span data-i18n="labelName">Full Name / Company *</span>
+              <input type="text" id="clientName" name="clientName" placeholder="e.g., Daw Khin Mar / Studio Siam" required />
+            </label>
+            <label>
+              <span data-i18n="labelChannel">Preferred Reply Channel *</span>
+              <select id="preferredChannel" name="preferredChannel">
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Viber">Viber</option>
+                <option value="LINE">LINE</option>
+                <option value="Facebook Messenger">Facebook Messenger</option>
+                <option value="WeChat">WeChat</option>
+                <option value="Email">Email</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span data-i18n="labelContact">Phone / Handle / Email *</span>
+              <input type="text" id="clientContact" name="clientContact" placeholder="+95 / +66 / @handle / email" required />
+            </label>
+            <label>
+              <span data-i18n="labelDestination">Destination City &amp; Country *</span>
+              <input type="text" id="destination" name="destination" placeholder="e.g., Yangon, Chiang Mai, Singapore" required />
+            </label>
+          </div>
+
+          <label>
+            <span data-i18n="labelSummary">Selected Items &amp; Specifications (Auto-Filled)</span>
+            <textarea id="quoteSummary" name="quoteSummary" rows="5" placeholder="Select items from the catalog above or describe custom dimensions, marble grade (A/B/C), and finish..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-i18n="btnSendQuote">Send via Preferred Channel</button>
+            <button type="button" id="copyQuoteBtn" class="btn btn-secondary" data-i18n="btnCopyQuote">Copy Formatted Inquiry</button>
+          </div>
+          <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="images/logo.jpg"
+          alt="YE YINT OO"
+          class="footer-logo-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';"
+        />
+        <strong class="footer-logo-fallback" style="display:none;">YE YINT OO MARBLE</strong>
+        <p data-i18n="footerTagline">Sagyin Hills Quarry Sourcing • Custom Statues, Architectural Slabs &amp; Bespoke Stone Furniture</p>
+      </div>
+      <div class="footer-links">
+        <a href="#heritage" data-i18n="navHeritage">Sagyin Heritage</a>
+        <a href="#catalog" data-i18n="navCatalog">Collections</a>
+        <a href="#process" data-i18n="navProcess">9-Stage Craft</a>
+        <a href="#contact" data-i18n="navContact">Direct Inquiry</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Quotation Cart Drawer -->
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-drawer-backdrop" id="closeCartBackdrop"></div>
+    <div class="cart-drawer-panel" role="dialog" aria-modal="true" aria-label="Quotation List">
+      <div class="cart-head">
+        <h3 data-i18n="cartDrawerTitle">Quotation List</h3>
+        <button id="closeCartBtn" type="button" class="icon-btn" aria-label="Close Quotation List">&times;</button>
+      </div>
+      <div id="cartItemsContainer" class="cart-items"></div>
+      <div class="cart-foot">
+        <div class="cart-total-row">
+          <span data-i18n="cartSelectedPieces">Selected Pieces</span>
+          <strong id="cartTotalItems">0</strong>
+        </div>
+        <button id="proceedToFormBtn" type="button" class="btn btn-primary btn-block" data-i18n="btnAutoFillForm">Auto-Fill Quotation Form</button>
+        <button id="sendCartWhatsAppBtn" type="button" class="btn btn-secondary btn-block" data-i18n="btnSendWhatsApp">Send Directly on WhatsApp</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Floating Quick-Chat Bubble -->
+  <div class="quick-chat" id="quickChatWidget">
+    <div class="quick-chat-menu" id="quickChatMenu" aria-hidden="true">
+      <div class="quick-chat-title" data-i18n="qcTitle">Chat with YE YINT OO</div>
+      <a id="qcWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a id="qcViber" href="#" target="_blank" rel="noopener">Viber</a>
+      <a id="qcLine" href="#" target="_blank" rel="noopener">LINE</a>
+      <a id="qcMessenger" href="#" target="_blank" rel="noopener">Messenger</a>
+      <button type="button" id="qcWeChatBtn">WeChat (Copy ID)</button>
+      <a id="qcEmail" href="#">Email Desk</a>
+    </div>
+    <button type="button" id="quickChatToggle" class="quick-chat-btn" aria-expanded="false" aria-label="Open Quick Chat Channels">
+      <span data-i18n="qcBtn">Quick Chat</span>
+    </button>
+  </div>
+
+  <!-- WeChat Modal -->
+  <div id="wechatModal" class="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="wechatModalTitle">
+      <h3 id="wechatModalTitle" data-i18n="wcModalTitle">Connect via WeChat</h3>
+      <p data-i18n="wcModalDesc">Search our official factory trade WeChat ID for live slab videos and export quotes:</p>
+      <div class="wechat-id-box">
+        <code id="wechatIdDisplay">YEYINTOO_MARBLE</code>
+        <button type="button" id="copyWechatIdBtn" class="btn btn-primary btn-sm" data-i18n="btnCopyId">Copy ID</button>
+      </div>
+      <p id="wechatCopyStatus" class="form-feedback"></p>
+      <button type="button" id="closeWechatModal" class="btn btn-secondary btn-block" data-i18n="btnClose">Close</button>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
