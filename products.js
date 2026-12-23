@@ -7,7 +7,7 @@ window.YYO_CONFIG = {
     whatsappNumber: "959000000000", // International format without '+' (e.g., 959xxxxxxxxx)
     viberNumber: "959000000000",    // International format without '+'
     lineUrl: "https://line.me/ti/p/~yeyintoo_marble",
-    messengerUrl: "https://m.me/yeyintoomarble",
+    messengerUrl: "https://www.facebook.com/profile.php?id=100066598825179&locale=th_TH",
     wechatId: "YEYINTOO_MARBLE",
     email: "sales@yeyintoomarble.com"
   }
