@@ -289,7 +289,7 @@ window.YYO_PRODUCTS = [
     sku: "YYO-ST-101",
     category: "statues",
     tone: "statue",
-    image: "images/buddha-lustrous-white.jpg",
+    image: "images/buddha-lustrous-white.jpg.jpg.jpg",
     name: {
       en: "Lustrous Sagyin White Marble Buddha (Abhaya Mudra)",
       my: "စကျင်ကျောက်ဖြူသားအရောင်တင် ဗုဒ္ဓရုပ်ပွားတော် (အဘယမုဒြာ)",
@@ -328,7 +328,7 @@ window.YYO_PRODUCTS = [
     sku: "YYO-ST-102",
     category: "statues",
     tone: "statue",
-    image: "images/buddha-honey-amber.jpg",
+    image: "images/buddha-honey-amber.jpg.jpg.jpg.jpg.jpg.jpg.jpg.jpg.jpg.jpg",
     name: {
       en: "Honey-Amber Sagyin Marble Buddha (Bhumisparsha Mudra)",
       my: "ပျားရည်ရောင် စကျင်ကျောက် ဗုဒ္ဓရုပ်ပွားတော် (ဘူမိဖဿမုဒြာ)",
@@ -367,7 +367,7 @@ window.YYO_PRODUCTS = [
     sku: "YYO-ST-103",
     category: "statues",
     tone: "statue",
-    image: "images/buddha-matte-white.jpg",
+    image: "images/buddha-matte-white.jpg.jpg.jpg.jpg.jpg.jpg.jpg.jpg.jpg",
     name: {
       en: "Pure Snow-White Honed Marble Buddha (Abhaya Mudra)",
       my: "နှင်းဖြူရောင် စကျင်ကျောက် ဗုဒ္ဓရုပ်ပွားတော် (အဘယမုဒြာ)",
